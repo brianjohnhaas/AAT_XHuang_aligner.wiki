@@ -56,6 +56,11 @@ ie.
 show *gap2 *nap > mult_alignment_file.txt
 ```
 
+
+An example of the multiple alignment output format including spliced alignments of protein and EST sequences is available [here](https://aatpackage.sourceforge.net/multalignment.show.txt).
+
+# Simple execution using AAT.pl
+
 The AAT.pl script is used to provide a single interface to running the entire AAT pipeline.
 
 ```
@@ -111,8 +116,6 @@ The AAT.pl script is used to provide a single interface to running the entire AA
 
 # Sample data and pipeline execution
 See the sample_data/ contents, and try running the runMe.sh script, which provides an example of how to execute the software.
-
-An example of the multiple alignment output format including spliced alignments of protein and EST sequences is available [here](https://aatpackage.sourceforge.net/multalignment.show.txt).
 
 # Referencing AAT
 [A Tool for Analyzing and Annotating Genomic Sequences, Genomics 46,37-45 (1997)](https://aatpackage.sourceforge.net/AAT.pdf)
