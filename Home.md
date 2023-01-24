@@ -13,50 +13,49 @@ The AAT software continues to be maintained by [Xiaoqiu Huang](http://www.cs.ias
 
 The latest version of the AAT software tool suite can be downloaded [here](https://sourceforge.net/projects/aatpackage/files/).
 
-Table of Contents
-[AAT package contents](https://aatpackage.sourceforge.net/#A_overview)
 
-[Building AAT](https://aatpackage.sourceforge.net/#A_building_AAT)
 
-[Running AAT to generate spliced protein or nucleotide genome alignments](https://aatpackage.sourceforge.net/#A_running_AAT)
-
-[Sample data and pipeline execution](https://aatpackage.sourceforge.net/#A_sample_data)
-
-[Referencing AAT](https://aatpackage.sourceforge.net/#A_lit_reference)
-
-[Contact us](https://aatpackage.sourceforge.net/#A_mailing_list)
-
-AAT package contents
+# AAT package contents
 The AAT package includes the following tools:
 
-dds (a blast-like dna/dna search and alignment tool)
-gap2 (nucleotide spliced alignment tool)
-dps (a blast-linke protein/dna search and alignment tool)
-nap (protein to genome spliced alignment tool)
-ext and filter (output parsing tools required by the above)
-show (multiple alignment tool, given gap2 and nap outputs)
-Building AAT
-Obtain the AAT software [here](https://sourceforge.net/projects/aatpackage/files/).
+- dds (a blast-like dna/dna search and alignment tool)
+- gap2 (nucleotide spliced alignment tool)
+- dps (a blast-linke protein/dna search and alignment tool)
+- nap (protein to genome spliced alignment tool)
+- ext and filter (output parsing tools required by the above)
+- show (multiple alignment tool, given gap2 and nap outputs)
+
+# Building AAT
+Obtain the AAT software [here](https://github.com/brianjohnhaas/AAT_XHuang_aligner/releases).
 
 To compile the source code, type:
 
+```
 ./configure --prefix=`pwd`
 make
 make install
+```
+
 The executables will be placed in the /bin directory.
 
-Running AAT to Generate Spliced Protein or Nucleotide Genome Alignments
-The cDNA/EST alignment pipeline includes:
+# Running AAT to Generate Spliced Protein or Nucleotide Genome Alignments
 
-dds -> ext -> filter -> gap2
-The protein spliced alignment pipeline includes:
+### The cDNA/EST alignment pipeline includes:
 
-dps -> ext -> filter -> nap
+- dds -> ext -> filter -> gap2
+
+### The protein spliced alignment pipeline includes:
+
+- dps -> ext -> filter -> nap
+
 The resulting gap2 and nap output files for a single genomic DNA sequence query can be combined into a multiple alignment (very useful visualization tool) using show.
 
 ie.
 
+```
 show *gap2 *nap > mult_alignment_file.txt
+```
+
 The AAT.pl script is used to provide a single interface to running the entire AAT pipeline.
 
 ```
@@ -110,11 +109,11 @@ The AAT.pl script is used to provide a single interface to running the entire AA
 ##########################################################################################
 ```
 
-Sample data and pipeline execution
+# Sample data and pipeline execution
 See the sample_data/ contents, and try running the runMe.sh script, which provides an example of how to execute the software.
 
 An example of the multiple alignment output format including spliced alignments of protein and EST sequences is available [here](https://aatpackage.sourceforge.net/multalignment.show.txt).
 
-Referencing AAT
+# Referencing AAT
 [A Tool for Analyzing and Annotating Genomic Sequences, Genomics 46,37-45 (1997)](https://aatpackage.sourceforge.net/AAT.pdf)
 
